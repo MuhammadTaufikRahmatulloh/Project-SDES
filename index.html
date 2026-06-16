@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulasi S-DES</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Simulasi S-DES</h1>
+
+    <div class="form-group">
+        <label>Input 8-bit</label>
+        <input type="text" id="textInput" maxlength="8">
+    </div>
+
+    <div class="form-group">
+        <label>Key 10-bit</label>
+        <input type="text" id="keyInput" maxlength="10">
+    </div>
+
+    <div class="form-group">
+        <label>Mode</label>
+        <select id="mode">
+            <option value="encrypt">Enkripsi</option>
+            <option value="decrypt">Dekripsi</option>
+        </select>
+    </div>
+
+    <button onclick="processData()">Submit</button>
+    <button onclick="resetForm()">Reset</button>
+
+    <h2>Hasil</h2>
+    <div id="result"></div>
+
+    <button onclick="toggleSteps()">
+        Tampilkan Solusi Penyelesaian
+    </button>
+
+    <div id="steps"></div>
+
+</div>
+
+<script src="js/sdes.js"></script>
+<script src="js/keyGenerator.js"></script>
+<script src="js/encryption.js"></script>
+<script src="js/decryption.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
